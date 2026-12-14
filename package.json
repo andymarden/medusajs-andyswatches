@@ -31,7 +31,7 @@
     "@medusajs/framework": "2.23.0",
     "@medusajs/medusa": "2.23.0",
     "@medusajs/ui": "4.3.0",
-    "@tanstack/react-query": "5.107.2",
+    "@tanstack/react-query": "5.107.1",
     "dotenv": "^18.0.10",
     "nodemailer": "^10.6.0",
     "react-i18next": "18.0.1",
